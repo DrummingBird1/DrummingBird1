@@ -59,3 +59,5 @@ If one of these tools is useful to you, you can support its development:
 ## 🤝 Get in touch
 
 Found a bug or have an idea? Open an issue in the project's repository. I'm open to suggestions and collaboration.
+
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)
