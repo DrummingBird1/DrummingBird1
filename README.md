@@ -20,9 +20,9 @@
 | --- | --- | --- |
 | [**Shadow Slayer**](https://solvaris-website.pages.dev/projects/shadow-slayer/) | Indie game by Solvaris on Steam. | [Steam](https://store.steampowered.com/app/4960790/Shadow_Slayer/) |
 | [**GoW PSP Recomp**](https://github.com/DrummingBird1/gow-psp-recomp) | Unofficial native PC ports of God of War: Chains of Olympus and Ghost of Sparta (PSP) by static recompilation. Bring your own disc. | [Download](https://github.com/DrummingBird1/gow-psp-recomp/releases/latest) |
-| [**Soleanna (sonic06-recomp)**](https://github.com/DrummingBird1/sonic06-recomp) | Unofficial PC port of Sonic the Hedgehog (2006), PS3 version, by static recompilation. Built from your own disc. | [Download](https://github.com/DrummingBird1/sonic06-recomp/releases/latest) |
-| [**PortHub**](https://github.com/DrummingBird1/PortHub) | Install, update and launch native PC ports of classic console games, safely. Bring your own ROM. | |
-| [**Gridwake**](https://github.com/DrummingBird1/gridwake) | Story-driven 3D browser game: relight a neon city in 2087. TypeScript and Three.js, English and Hebrew. | [Play](https://gridwake.pages.dev/) |
+| [**Soleanna (sonic06-recomp)**](https://github.com/solvaris-studio/sonic06-recomp) | Unofficial PC port of Sonic the Hedgehog (2006), PS3 version, by static recompilation. Built from your own disc. | [Download](https://github.com/solvaris-studio/sonic06-recomp/releases/latest) |
+| [**PortHub**](https://github.com/solvaris-studio/PortHub) | Install, update and launch native PC ports of classic console games, safely. Bring your own ROM. | |
+| [**Gridwake**](https://github.com/solvaris-studio/gridwake) | Story-driven 3D browser game: relight a neon city in 2087. TypeScript and Three.js, English and Hebrew. | [Play](https://gridwake.pages.dev/) |
 
 ## 🧩 Chrome extensions
 
@@ -41,18 +41,18 @@
 | --- | --- | --- |
 | [**NoveLauncher**](https://github.com/DrummingBird1/NoveLauncher) | A private, on-device AI launcher that ranks and groups your apps by how you use them. | [Website](https://drummingbird1.github.io/NoveLauncher/) |
 | [**PhoneLab**](https://github.com/DrummingBird1/PhoneLab) | Real-time Android hardware and sensor monitor, benchmark and thermal alerts, plus a browser dashboard. | [Website](https://drummingbird1.github.io/PhoneLab/) |
-| [**Camora**](https://github.com/DrummingBird1/camora) | Hub for IP cameras and HDMI capture cards: record, motion alerts, stream to browsers, DLNA TVs and Chromecast. | [Website](https://drummingbird1.github.io/camora/) |
-| [**AnyWeather**](https://github.com/DrummingBird1/anyweather) | Weather in Hebrew and English: what to wear, when to go out, and how four forecasts compare. | [Website](https://solvaris-website.pages.dev/projects/anyweather/) |
+| [**Camora**](https://github.com/solvaris-studio/camora) | Hub for IP cameras and HDMI capture cards: record, motion alerts, stream to browsers, DLNA TVs and Chromecast. | [Website](https://solvaris-studio.github.io/camora/) |
+| [**AnyWeather**](https://github.com/solvaris-studio/anyweather) | Weather in Hebrew and English: what to wear, when to go out, and how four forecasts compare. | [Website](https://solvaris-website.pages.dev/projects/anyweather/) |
 
 ## 🖥️ Desktop & web
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| [**ClipForge**](https://github.com/DrummingBird1/clipforge-app) | A local video studio for Windows: edit, brand and export gameplay clips and data videos as Shorts, TikToks and YouTube videos. | [Website](https://drummingbird1.github.io/clipforge-app/) · [Scoop bucket](https://github.com/DrummingBird1/scoop-clipforge) |
-| [**TaskLumen**](https://github.com/DrummingBird1/tasklumen) | A task manager for Windows that tells you why your PC is slow. | |
-| [**VaultKin**](https://github.com/DrummingBird1/vaultkin) | Zero-knowledge password manager and 2FA authenticator (desktop and browser extension). | [Website](https://solvaris-website.pages.dev/projects/vaultkin/) |
-| [**Tessaly**](https://github.com/DrummingBird1/tessaly) | An open-source game and application engine in Rust: Vulkan-first RHI, render graph, archetype ECS. | [Website](https://drummingbird1.github.io/tessaly/) |
-| [**Tzafir (RedAlert)**](https://github.com/DrummingBird1/RedAlert) | Real-time Israeli Home Front Command alerts on an interactive map, in 14 languages. | [Live demo](https://drummingbird1.github.io/RedAlert/) |
+| [**ClipForge**](https://github.com/solvaris-studio/clipforge-app) | A local video studio for Windows: edit, brand and export gameplay clips and data videos as Shorts, TikToks and YouTube videos. | [Website](https://solvaris-studio.github.io/clipforge-app/) · [Scoop bucket](https://github.com/solvaris-studio/scoop-clipforge) |
+| [**TaskLumen**](https://github.com/solvaris-studio/tasklumen) | A task manager for Windows that tells you why your PC is slow. | |
+| [**VaultKin**](https://github.com/solvaris-studio/vaultkin) | Zero-knowledge password manager and 2FA authenticator (desktop and browser extension). | [Website](https://solvaris-website.pages.dev/projects/vaultkin/) |
+| [**Tessaly**](https://github.com/solvaris-studio/tessaly) | An open-source game and application engine in Rust: Vulkan-first RHI, render graph, archetype ECS. | [Website](https://solvaris-studio.github.io/tessaly/) |
+| [**Tzafir (RedAlert)**](https://github.com/solvaris-studio/RedAlert) | Real-time Israeli Home Front Command alerts on an interactive map, in 14 languages. | [Live demo](https://solvaris-studio.github.io/RedAlert/) |
 
 ## 💡 How I like to build
 
