@@ -8,7 +8,7 @@
 </p>
 <p align="center"><b>English</b> · <a href="README.he.md">עברית</a></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-games-dark.svg"><img src="assets/h-games-light.svg" width="100%" alt="Games and PC ports"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/h-games-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h-games-dark.svg"><img src="assets/h-games-light.svg" width="100%" alt="Games and PC ports"></picture></h3>
 
 <p align="center">
   <a href="https://store.steampowered.com/app/4960790/Shadow_Slayer/"><img src="assets/shadow-slayer.jpg" width="400" alt="Shadow Slayer: Our own game, on Steam."></a>
@@ -31,7 +31,7 @@
 
 <p align="center"><sub>Downloads: <a href="https://github.com/DrummingBird1/gow-psp-recomp/releases/latest">GoW PSP Recomp</a> · <a href="https://github.com/solvaris-studio/sonic06-recomp/releases/latest">Soleanna</a> · <a href="https://github.com/solvaris-studio/PortHub/releases/latest">PortHub</a></sub></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-browser-dark.svg"><img src="assets/h-browser-light.svg" width="100%" alt="Browser extensions"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/h-browser-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h-browser-dark.svg"><img src="assets/h-browser-light.svg" width="100%" alt="Browser extensions"></picture></h3>
 
 <p align="center">
   <a href="https://drummingbird1.github.io/nova-privacy/"><img src="assets/nova-privacy.jpg" width="400" alt="Nova Homepage: A private new-tab page for Chrome."></a>
@@ -55,7 +55,7 @@
 
 <p align="center"><sub>Chrome Web Store: <a href="https://chromewebstore.google.com/detail/jdankolobgfapkmceohblhhnjcdidmfm">GOG Enhancer</a> · <a href="https://chromewebstore.google.com/detail/ndlfmepkjifjbhdchbmhcifjnanhgfjk">PS Store Enhancer</a> · <a href="https://chromewebstore.google.com/detail/mkfmboecncielcihnejfamajbgjbjnhb">Steam Enhancer</a> · <a href="https://chromewebstore.google.com/detail/nova-%E2%80%94-my-homepage/imkkbleomhifdfgbnipinlbpmcemfbdp">Nova Homepage</a> · <a href="https://chromewebstore.google.com/detail/icdbdpbaikdclkmichehckncihdgaofp">TimeTrack</a> · <a href="https://chromewebstore.google.com/detail/wikilume-%E2%80%93-clean-wikipedi/ijfhflgjhfnjfcjhcbfhgedpmgkikdlj">WikiLume</a> · <a href="https://chromewebstore.google.com/detail/nmahnnmkckjalchhjnbbgicdpldkaoai">Backscroll</a></sub></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-android-dark.svg"><img src="assets/h-android-light.svg" width="100%" alt="Android"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/h-android-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h-android-dark.svg"><img src="assets/h-android-light.svg" width="100%" alt="Android"></picture></h3>
 
 <p align="center">
   <a href="https://drummingbird1.github.io/Habayta/"><img src="assets/habayta.jpg" width="400" alt="Habayta: A private Android home screen you arrange yourself."></a>
@@ -76,7 +76,7 @@
 
 <p align="center"><sub>On GitHub: <a href="https://github.com/DrummingBird1/Habayta">Habayta</a> · <a href="https://github.com/solvaris-studio/camora">Camora</a> · <a href="https://github.com/solvaris-studio/hed-recorder">Hed</a> · <a href="https://github.com/DrummingBird1/PhoneLab">PhoneLab</a> · <a href="https://github.com/solvaris-studio/anyweather">AnyWeather</a></sub></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-desktop-dark.svg"><img src="assets/h-desktop-light.svg" width="100%" alt="Desktop and tools"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/h-desktop-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h-desktop-dark.svg"><img src="assets/h-desktop-light.svg" width="100%" alt="Desktop and tools"></picture></h3>
 
 <p align="center">
   <a href="https://solvaris-studio.github.io/clipforge-app/"><img src="assets/clipforge.jpg" width="400" alt="ClipForge: A local video studio for Windows."></a>

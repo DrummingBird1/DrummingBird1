@@ -8,7 +8,7 @@
 </p>
 <p align="center"><a href="README.md">English</a> · <b>עברית</b></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-games-he-dark.svg"><img src="assets/h-games-he-light.svg" width="100%" alt="משחקים וגרסאות PC"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/h-games-he-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h-games-he-dark.svg"><img src="assets/h-games-he-light.svg" width="100%" alt="משחקים וגרסאות PC"></picture></h3>
 
 <p align="center" dir="rtl">
   <a href="https://store.steampowered.com/app/4960790/Shadow_Slayer/"><img src="assets/shadow-slayer.jpg" width="400" alt="Shadow Slayer: המשחק שלנו, ב־Steam."></a>
@@ -37,7 +37,7 @@
 
 <p align="center" dir="rtl"><sub>הורדות: <a href="https://github.com/DrummingBird1/gow-psp-recomp/releases/latest">GoW PSP Recomp</a>‏ · ‏<a href="https://github.com/solvaris-studio/sonic06-recomp/releases/latest">Soleanna</a>‏ · ‏<a href="https://github.com/solvaris-studio/PortHub/releases/latest">PortHub</a></sub></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-browser-he-dark.svg"><img src="assets/h-browser-he-light.svg" width="100%" alt="תוספים לדפדפן"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/h-browser-he-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h-browser-he-dark.svg"><img src="assets/h-browser-he-light.svg" width="100%" alt="תוספים לדפדפן"></picture></h3>
 
 <p align="center" dir="rtl">
   <a href="https://drummingbird1.github.io/nova-privacy/"><img src="assets/nova-privacy.jpg" width="400" alt="Nova Homepage: דף כרטיסייה חדשה, יפה ופרטי."></a>
@@ -68,7 +68,7 @@
 
 <p align="center" dir="rtl"><sub>חנות Chrome‏: <a href="https://chromewebstore.google.com/detail/jdankolobgfapkmceohblhhnjcdidmfm">GOG Enhancer</a>‏ · ‏<a href="https://chromewebstore.google.com/detail/ndlfmepkjifjbhdchbmhcifjnanhgfjk">PS Store Enhancer</a>‏ · ‏<a href="https://chromewebstore.google.com/detail/mkfmboecncielcihnejfamajbgjbjnhb">Steam Enhancer</a>‏ · ‏<a href="https://chromewebstore.google.com/detail/nova-%E2%80%94-my-homepage/imkkbleomhifdfgbnipinlbpmcemfbdp">Nova Homepage</a>‏ · ‏<a href="https://chromewebstore.google.com/detail/icdbdpbaikdclkmichehckncihdgaofp">TimeTrack</a>‏ · ‏<a href="https://chromewebstore.google.com/detail/wikilume-%E2%80%93-clean-wikipedi/ijfhflgjhfnjfcjhcbfhgedpmgkikdlj">WikiLume</a>‏ · ‏<a href="https://chromewebstore.google.com/detail/nmahnnmkckjalchhjnbbgicdpldkaoai">Backscroll</a></sub></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-android-he-dark.svg"><img src="assets/h-android-he-light.svg" width="100%" alt="Android"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/h-android-he-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h-android-he-dark.svg"><img src="assets/h-android-he-light.svg" width="100%" alt="Android"></picture></h3>
 
 <p align="center" dir="rtl">
   <a href="https://drummingbird1.github.io/Habayta/"><img src="assets/habayta.jpg" width="400" alt="Habayta: מסך בית פרטי ל־Android שאתם מסדרים בעצמכם, עם הצעות שמחושבות בטלפון."></a>
@@ -95,7 +95,7 @@
   <li><a href="https://github.com/solvaris-studio/anyweather/blob/main/README.he.md"><b>AnyWeather</b></a>: מזג אוויר בעברית: מה ללבוש, מתי לצאת, והשוואה בין ארבע תחזיות.</li>
 </ul>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-desktop-he-dark.svg"><img src="assets/h-desktop-he-light.svg" width="100%" alt="מחשב וכלים"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/h-desktop-he-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h-desktop-he-dark.svg"><img src="assets/h-desktop-he-light.svg" width="100%" alt="מחשב וכלים"></picture></h3>
 
 <p align="center" dir="rtl">
   <a href="https://solvaris-studio.github.io/clipforge-app/"><img src="assets/clipforge.jpg" width="400" alt="ClipForge: סטודיו וידאו מקומי ל־Windows: קטעי משחק וסרטוני נתונים לרשתות."></a>
