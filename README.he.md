@@ -1,5 +1,5 @@
 <!-- solvaris-links:custom -->
-<p align="center"><img src="assets/hero-he.svg" width="100%" alt="Solvaris. משחקים וכלים שנשארים אצלכם במכשיר."></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/hero-he-narrow.svg"><img src="assets/hero-he.svg" width="100%" alt="Solvaris. משחקים וכלים שנשארים אצלכם במכשיר."></picture></p>
 
 <p align="center">
   <a href="https://solvaris-website.pages.dev/he/"><img src="assets/b-web-he.svg" height="36" alt="האתר"></a>
