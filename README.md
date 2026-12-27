@@ -1,5 +1,5 @@
 <!-- solvaris-links:custom -->
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Solvaris. Games and tools that stay on your device."></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/hero-narrow.svg"><img src="assets/hero.svg" width="100%" alt="Solvaris. Games and tools that stay on your device."></picture></p>
 
 <p align="center">
   <a href="https://solvaris-website.pages.dev/"><img src="assets/b-web.svg" height="36" alt="Website"></a>
